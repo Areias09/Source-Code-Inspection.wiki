@@ -20,7 +20,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 Identificador	CSU01
 Nome	Inserir dinheiro
 Atores	Cliente
-Sumário	Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.
+Sumário	Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia pode ser representada tanto por papel moeda quanto por moeda, afim de facilitar o troco.
 Complexidade	Médio
 Regras de Negócio	N/D
 Pré-condições	N/D
@@ -29,12 +29,12 @@ Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
 
 Fluxo Principal
-Ações do Ator	Ações do Sistema
-1. O Cliente insere uma nota de papel-moeda.	
+Ações do Ator	Ações do  Sistema
+1. O Cliente insere uma nota de papel-moeda ou moeda.	
 	2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
-	3. O Sistema valida a nota de papel-moeda inserida.
+	3. O Sistema valida a nota ou moeda inserida.
 	4. O Sistema adiciona o valor ao saldo disponível.
-	5. O Sistema informa que a nota de papel-moeda foi aceita.
+	5. O Sistema informa que a nota ou moeda foi aceita.
 	6. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
 Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
