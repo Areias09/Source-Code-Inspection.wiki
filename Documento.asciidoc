@@ -86,15 +86,16 @@ Pontos de Extensão	N/D
 Fluxo Principal
 Ações do Ator	Ações do Sistema
 1. O Cliente solicita devolução do saldo restante como troco.	
-	2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.
+	2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas ou moeda.
 	3. O Sistema zera o valor do saldo.
 	3. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
-Fluxo Principal
+Fluxo de Exceção
 Ações do Ator	Ações do Sistema
-1. O Cliente solicita devolução do saldo restante como troco.	
-	2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.
-	3. O Sistema zera o valor do saldo.
+                1. O sistema informa que não há troco e pergunta se o cliente deseja proceguir.	
+2. O cliente informa se deseja prosseguir ou não.
+	        3. [se cancelar] O Sistema encerra o processo. Caso de Uso é encerrado
+                4. [se prosseguir] volta ao fluxo principal.
 
 1.4	Protótipos
 
