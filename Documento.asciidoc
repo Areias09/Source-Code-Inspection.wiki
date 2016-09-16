@@ -50,11 +50,11 @@ Ações do Ator	Ações do Sistema
 Identificador	CSU02
 Nome	Solicitar bilhete
 Atores	Cliente
-Sumário	Um único bilhete de transporte é impresso.
+Sumário	Um ou mais bilhete de transporte é impresso.
 Complexidade	Fácil
 Regras de Negócio	N/D
 Pré-condições	N/D
-Pós-condição	Um bilhete é impresso e seu valor é debitado do saldo disponível.
+Pós-condição	Um ou mais bilhete são impressos e seu valor é debitado do saldo disponível.
 Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
 
